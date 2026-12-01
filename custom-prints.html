@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Prints | Amber Wings Creations</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <h1>Amber Wings Creations</h1>
+
+        <nav>
+            <a href="index.htm">Home</a>
+            <a href="creations.html">Shop</a>
+            <a href="custom-prints.html">Custom Prints</a>
+            <a href="events.html">Events</a>
+            <a href="businesses.html">Businesses</a>
+        </nav>
+	<button id="theme-toggle" class="theme-button">
+        🌙 Dark Mode
+    	</button>
+    </header>
+
+    <main class="detail-page">
+
+        <h2>Bring Your Ideas to Life!</h2>
+
+        <p>
+            Have an idea for a unique 3D-printed creation?
+            Amber Wings Creations can help bring your imagination
+            to life. Tell us what you have in mind!
+        </p>
+
+        <form class="custom-form"
+              action="mailto:amberwingscreations@gmail.com"
+              method="post"
+              enctype="text/plain">
+
+            <label for="email">Your Email Address:</label>
+
+            <input type="email"
+                   id="email"
+                   name="Email"
+                   placeholder="Enter your email address"
+                   required>
+
+            <label for="description">
+                Describe the Item You Would Like Printed:
+            </label>
+
+            <textarea id="description"
+                      name="Custom Print Description"
+                      rows="8"
+                      placeholder="Describe your idea, size, colors, details, or any special requests..."
+                      required></textarea>
+
+            <button type="submit">
+                Submit Custom Print Request
+            </button>
+
+        </form>
+
+        <a href="index.htm" class="page-button">
+            Return to Homepage
+        </a>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Amber Wings Creations</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
