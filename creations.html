@@ -22,9 +22,10 @@
             <a href="events.html">Events</a>
             <a href="businesses.html">Businesses</a>
         </nav>
-	<button id="theme-toggle" class="theme-button">
-        🌙 Dark Mode
-    	</button>
+
+        <button id="theme-toggle" class="theme-button">
+            🌙 Dark Mode
+        </button>
     </header>
 
     <main class="detail-page">
@@ -33,77 +34,235 @@
 
         <p>
             Browse our collection of unique 3D-printed items.
-            Select a category below to discover what we offer!
+            Scroll through each category to discover what we offer!
         </p>
 
+        <!-- CATEGORY NAVIGATION -->
         <div class="category-buttons">
             <a href="#magical">Magical Creatures</a>
             <a href="#animals">Regular Animals</a>
             <a href="#holiday">Holiday Themes</a>
         </div>
 
-        <section id="magical">
+
+        <!-- MAGICAL CREATURES -->
+        <section id="magical" class="gallery-section">
+
             <h2>Magical Creatures</h2>
 
-            <div class="product-grid">
+            <p>Explore our collection of dragons and fantasy creatures.</p>
 
-                <article class="product-card">
-                    <img src="images/blossom_dragon.png.png"
-                         alt="Blossom dragon 3D print">
+            <div class="gallery-wrapper">
 
-                    <h3>Blossom Dragon</h3>
+                <button class="scroll-button left"
+                        aria-label="Previous dragon"
+                        type="button">
+                    &#10094;
+                </button>
 
-                    <p>A colorful fantasy-inspired dragon creation.</p>
+                <div class="product-gallery">
 
-                    <a href="custom-prints.html">
-                        Ask About This Item
-                    </a>
-                </article>
+                    <article class="product-card">
+                        <img src="images/blossom_dragon.png.png"
+                             alt="Blossom Dragon">
+
+                        <h3>Blossom Dragon</h3>
+
+                        <p>A colorful fantasy-inspired dragon creation.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/dragon1.png"
+                             alt="Adult Crystal Dragon">
+
+                        <h3>Adult Crystal Dragon</h3>
+
+                        <p>A unique 3D-printed fantasy dragon.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/dragon2.png"
+                             alt="Adult Crystal Wolf Dragon">
+
+                        <h3>Adult Crystal Wolf Dragon</h3>
+
+                        <p>Another colorful addition to our collection.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                </div>
+
+                <button class="scroll-button right"
+                        aria-label="Next dragon"
+                        type="button">
+                    &#10095;
+                </button>
 
             </div>
+
+            <p class="scroll-hint">
+                Use the arrows to browse our dragons.
+            </p>
+
         </section>
 
-        <section id="animals">
+
+        <!-- REGULAR ANIMALS -->
+        <section id="animals" class="gallery-section">
+
             <h2>Regular Animals</h2>
 
-            <div class="product-grid">
+            <p>Discover our collection of 3D-printed animal designs.</p>
 
-                <article class="product-card">
-                    <img src="images/horse.png.png"
-                         alt="3D printed horse figures">
+            <div class="gallery-wrapper">
 
-                    <h3>Horse Collection</h3>
+                <button class="scroll-button left"
+                        aria-label="Previous animal"
+                        type="button">
+                    &#10094;
+                </button>
 
-                    <p>Creative animal designs for collectors and gifts.</p>
+                <div class="product-gallery">
 
-                    <a href="custom-prints.html">
-                        Ask About This Item
-                    </a>
-                </article>
+                    <article class="product-card">
+                        <img src="images/horse.png.png"
+                             alt="Horse collection">
+
+                        <h3>Horse Collection</h3>
+
+                        <p>Creative animal designs for collectors and gifts.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/ram.png"
+                             alt="Ram">
+
+                        <h3>Ram</h3>
+
+                        <p>A fun and creative animal figure.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/shark.png"
+                             alt="Shark">
+
+                        <h3>Shark</h3>
+
+                        <p>A unique addition to our animal collection.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                </div>
+
+                <button class="scroll-button right"
+                        aria-label="Next animal"
+                        type="button">
+                    &#10095;
+                </button>
 
             </div>
+
+            <p class="scroll-hint">
+                Use the arrows to browse our animals.
+            </p>
+
         </section>
 
-        <section id="holiday">
+
+        <!-- HOLIDAY THEMES -->
+        <section id="holiday" class="gallery-section">
+
             <h2>Holiday Themes</h2>
 
-            <div class="product-grid">
+            <p>Find festive decorations and seasonal creations.</p>
 
-                <article class="product-card">
-                    <img src="images/christmas__countdown.png.png"
-                         alt="Christmas countdown decoration">
+            <div class="gallery-wrapper">
 
-                    <h3>Christmas Countdown</h3>
+                <button class="scroll-button left"
+                        aria-label="Previous holiday item"
+                        type="button">
+                    &#10094;
+                </button>
 
-                    <p>A festive decoration to help celebrate the season.</p>
+                <div class="product-gallery">
 
-                    <a href="custom-prints.html">
-                        Ask About This Item
-                    </a>
-                </article>
+                    <article class="product-card">
+                        <img src="images/christmas__countdown.png.png"
+                             alt="Christmas countdown decoration">
+
+                        <h3>Christmas Countdown</h3>
+
+                        <p>A festive decoration to help celebrate the season.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/nutcracker.png"
+                             alt="Nutcracker">
+
+                        <h3>Nutcracker</h3>
+
+                        <p>A festive seasonal 3D-printed creation.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/reindeer.png"
+                             alt="Reindeer">
+
+                        <h3>Reindeer</h3>
+
+                        <p>A fun decoration for the holiday season.</p>
+
+                        <a href="custom-prints.html">
+                            Ask About This Item
+                        </a>
+                    </article>
+
+                </div>
+
+                <button class="scroll-button right"
+                        aria-label="Next holiday item"
+                        type="button">
+                    &#10095;
+                </button>
 
             </div>
+
+            <p class="scroll-hint">
+                Use the arrows to browse holiday items.
+            </p>
+
         </section>
+
 
         <a href="index.htm" class="page-button">
             Return to Homepage
@@ -114,6 +273,8 @@
     <footer>
         <p>&copy; 2026 Amber Wings Creations</p>
     </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
